@@ -1,7 +1,5 @@
 ## Hi there 👋
-
-**nooralam-software-engineer/nooralam-software-engineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+## I am a Software Engineer
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
